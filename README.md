@@ -12,7 +12,7 @@ This project explores customer purchase behaviour using Exploratory Data Analysi
 • Cleaned Shape: 166,821 rows × 12 columns (after dropping incomplete rows where missing values exceeded 30% in Product_Category_2 and Product_Category_3)
 • Features: User_ID, Product_ID, Gender, Age, Occupation, City_Category, Stay_In_Current_City_Years, Marital_Status, Product_Category_1, Product_Category_2, Product_Category_3, and Purchase
 
-Methodology & Workflow
+#Methodology & Workflow
 
 1. Data Inspection & Cleaning:
 	• Audited missing values and removed records exceeding the 30% null threshold (Product_Category_2 and Product_Category_3).
