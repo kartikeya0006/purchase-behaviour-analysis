@@ -1,20 +1,18 @@
-# purchase-behaviour-analysis
-Analysis of customer purchase behaviour using Python, Exploratory Data Analysis (EDA), and statistical hypothesis testing to uncover purchasing patterns and business insights.  Copy description
 Purchase Behaviour Analysis
 
 
-**Project Overview**
+#Project Overview
 
 This project explores customer purchase behaviour using Exploratory Data Analysis (EDA) and statistical hypothesis testing on retail transaction data (550,068 initial records across 12 demographic and product features). The goal is to examine customer demographics, evaluate spending patterns across segments, and test business assumptions using formal statistical methods.
 
-**Dataset Summary**
+#Dataset Summary
 
 • Dataset Source: Black Friday Sales Dataset (train.csv)
 • Initial Shape: 550,068 rows × 12 columns
 • Cleaned Shape: 166,821 rows × 12 columns (after dropping incomplete rows where missing values exceeded 30% in Product_Category_2 and Product_Category_3)
 • Features: User_ID, Product_ID, Gender, Age, Occupation, City_Category, Stay_In_Current_City_Years, Marital_Status, Product_Category_1, Product_Category_2, Product_Category_3, and Purchase
 
-**Methodology & Workflow**
+Methodology & Workflow
 
 1. Data Inspection & Cleaning:
 	• Audited missing values and removed records exceeding the 30% null threshold (Product_Category_2 and Product_Category_3).
@@ -32,7 +30,7 @@ This project explores customer purchase behaviour using Exploratory Data Analysi
 	• 2-Sample Independent T-Test: Tested whether married and unmarried customers spend different amounts.
 	• Chi-Square Test of Independence: Tested whether Age group affects Marital_Status.
 
-**Hypothesis Testing Results**
+#Hypothesis Testing Results
 
 
 #Question	Statistical Test	Test Statistic & p-value	Conclusion (α = 0.05)
@@ -58,7 +56,8 @@ Hypothesis Testing ResultsExport to Sheets
 git clone https://github.com/kartikeya0006/purchase-behaviour-analysis.git
 cd purchase-behaviour-analysis
 Use code with caution.
-2. Install the required packages:bash
+2. Install the required libraries:bash
 pip install -r requirements.txt
 Use code with caution.
-3. Download the Black Friday Sales dataset (train.csv), place it in a data/ folder (data/train.csv), and run purchase_behaviour_analysis.ipynb.
+3. Run the notebook:
+	• Open purchase_behaviour_analysis.ipynb in Jupyter Notebook or VS Code and click Restart & Run All (the dataset is already included at data/train.csv).
